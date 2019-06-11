@@ -11,7 +11,7 @@
     * [[Gekko on Windows with Bash on Windows 10|installing_gekko_on_windows_with_bash_on_windows_10]]
     * [[Gekko on Server|configuring_gekko_on_a_server]]
     * [[Gekko on Raspberry pi 2 or 3|installing_gekko_on_raspberry_pi_2_or_3]]
-    * [[Gekko using Docker|installing_gekko_using_docker]]
+    * [[Gekko using Docker|Gekko using Docker]]
     * [[Gekko using Kubernetes|Gekko-using-Kubernetes]]
     * [[Updating Gekko|updating_gekko]]
   * Features
