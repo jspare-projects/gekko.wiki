@@ -1,14 +1,18 @@
   * Introduction
     * [[About Gekko|Home]]
-    * [[Supported exchanges|introduction/supported_exchanges]]
+    * [[Supported exchanges|supported_exchanges]]
   * Installation
-    * [[Installing gekko|intallation/installing_gekko]]
+    * [[Installing gekko|installing_gekko]]
   * Features
-    * [[Backtesting|features/backtesting]]
+    * [[Backtesting|backtesting]]
   * Strategies
-    * [[Introduction|strategies/introduction]]
+    * [[Introduction|introduction]]
   * Commandline
-    * [[About the commandline|commandline/about_the_commandline]]    
+    * [[About the commandline|commandline_about_the_commandline]]
+    * [[Plugins|commandline_plugins]]
+    * [[Importing|commandline_importing]]
+    * [[Backtesting|commandline_backtesting]]
+    * [[Tradebot|commandline_tradebot]]
   * Gekko-broker
     * [[Introduction|gekko-broker/introduction]]
   * Extending
