@@ -1,12 +1,31 @@
   * Introduction
     * [[About Gekko|Home]]
-    * [[Supported exchanges|supported_exchanges]]
+    * [[Supported Exchanges|introduction_supported_exchanges]]
+    * [[Scope|introduction_scope]]
+    * [[Getting Help|introduction_getting_help]]
+    * [[Road Map|introduction_roadmap]]
+    * [[Supporting the Project|introduction_supporting_the_project]]
   * Installation
     * [[Installing gekko|installing_gekko]]
+    * [[Gekko on Windows|installing_gekko_on_windows]]
+    * [[Gekko on Windows with Bash on Windows 10|installing_gekko_on_windows_with_bash_on_windows_10]]
+    * [[Gekko on Server|configuring_gekko_on_a_server]]
+    * [[Gekko on Raspberry pi 2 or 3|installing_gekko_on_raspberry_pi_2_or_3]]
+    * [[Gekko using Docker|installing_gekko_using_docker]]
+    * [[Gekko using Kubernetes|installing_gekko_using_k8s]]
+    * [[Updating Gekko|updating_gekko]]
   * Features
-    * [[Backtesting|backtesting]]
+    * [[Backtesting|features_backtesting]]
+    * [[Importing|features_importing]]
+    * [[Papertrading|features_papertrading]]
+    * [[Tradingbot|features_tradingbot]]    
   * Strategies
-    * [[Introduction|introduction]]
+    * [[Introduction|strategies_introduction]]
+    * [[Creating a Strategy|strategies_creating_a_strategy]]
+    * [[Gekko indicators|strategies_gekko_indicators]]
+    * [[Talib indicators|strategies_talib_indicators]]
+    * [[Tulip indicators|strategies_tulip_indicators]]
+
   * Commandline
     * [[About the commandline|commandline_about_the_commandline]]
     * [[Plugins|commandline_plugins]]
@@ -14,9 +33,18 @@
     * [[Backtesting|commandline_backtesting]]
     * [[Tradebot|commandline_tradebot]]
   * Gekko-broker
-    * [[Introduction|gekko-broker/introduction]]
+    * [[Introduction|gekko-broker_introduction]]
+    * [[Sticky Order|gekko-broker_sticky_order]]
+    * [[Wrapper API|gekko-broker_wrapper_api]]
   * Extending
-    * [[Add an exchange|extending/add_an_exchange]]
+    * [[Add a plugin|extending_add_a_plugin]]
+    * [[Add an exchange|extending_add_an_exchange]]
+    * [[Other software|extending_other_software]]
   * Internals
-    * [[Architecture|internals/architecture]]
+    * [[Architecture|internals_architecture]]
+    * [[Events|internals_events]]
+    * [[Server API|internals_server_api]]
+    * [[Gekko UI|internals_gekko_ui]]
+    * [[Budfox|internals_budfox]]
+    * [[Plugins|internals_plugins]]
     
