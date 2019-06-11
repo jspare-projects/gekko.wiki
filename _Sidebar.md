@@ -15,10 +15,10 @@
     * [[Gekko using Kubernetes|Gekko-using-Kubernetes]]
     * [[Updating Gekko|updating_gekko]]
   * Features
-    * [[Backtesting|features_backtesting]]
-    * [[Importing|features_importing]]
-    * [[Papertrading|features_papertrading]]
-    * [[Tradingbot|features_tradingbot]]    
+    * [[Backtesting|Backtesting]]
+    * [[Importing|Importing Data]]
+    * [[Papertrading|Paper Trading]]
+    * [[Tradingbot|Trading Bot]]    
   * Strategies
     * [[Introduction|strategies_introduction]]
     * [[Creating a Strategy|strategies_creating_a_strategy]]
