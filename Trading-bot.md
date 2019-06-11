@@ -1,5 +1,3 @@
-# Trading bot
-
 Once you have run enough simulations (using [backtesting](./backtesting.md) and [paper trading](./paper_trading.md)) and you are confident in your strategy you can use Gekko as a trading bot.
 
 Gekko will run your strategy on the live market and automatically trade on your exchange account when trade signals come out of your strategy.
