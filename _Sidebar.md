@@ -7,6 +7,7 @@
     * [[Supporting the Project|introduction_supporting_the_project]]
   * Installation
     * [[Installing gekko|installing_gekko]]
+    * [[Configuring gekko|Configuring Gekko]]
     * [[Gekko on Windows|installing_gekko_on_windows]]
     * [[Gekko on Windows with Bash on Windows 10|installing_gekko_on_windows_with_bash_on_windows_10]]
     * [[Gekko on Server|configuring_gekko_on_a_server]]
